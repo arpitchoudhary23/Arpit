@@ -19,7 +19,12 @@ model = DecisionTreeRegressor()
 
 model.fit(X_train, y_train)
 
-predictions = model.predict(X_test)
+# predictions = model.predict(X_test)
+
+print(predictions)
+input_no = float(input("enter hours of study"))
+predicted_score = pd.DataFrame([[input_no]],columns=['StudyHours'])
+prediction = model.predict(predicted_score)
 
 print("Predictions:")
-print(predictions)
+print(prediction)
